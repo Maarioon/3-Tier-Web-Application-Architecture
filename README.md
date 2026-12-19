@@ -1,5 +1,7 @@
 # 3-Tier-Web-Application-Architecture
 
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+
 Reference implementation of a classic **3-tier web application** on AWS, built with Terraform: a public presentation tier behind an Application Load Balancer, a private application tier in an Auto Scaling Group, and an isolated data tier on a Multi-AZ PostgreSQL instance. Security groups are chained so each tier only accepts traffic from the tier in front of it.
 
 ![Architecture](docs/architecture.svg)
